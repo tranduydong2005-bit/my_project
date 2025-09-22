@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "requesterUsername": "tranduydong2005-bit",
+  "requesterAvatarIconUri": {
+    "$mid": 1,
+    "path": "/u/227020517",
+    "scheme": "https",
+    "authority": "avatars.githubusercontent.com",
+    "query": "v=4"
+  },
+  "responderUsername": "",
+  "responderAvatarIconUri": {
+    "id": "copilot"
+  },
+  "initialLocation": "panel",
+  "requests": [],
+  "sessionId": "e7ea4d50-4ca5-413c-bcea-cf2ce7b41d38",
+  "creationDate": 1757924534178,
+  "isImported": false,
+  "lastMessageDate": 1757924534178
+}
